@@ -20,4 +20,4 @@ I’m a developer focused on Java, Python, MATLAB and SQL, and I’m working on 
 📬 Reach Me
 
 📩 Email: gozde.dirican@gmail.com
-🔗 LinkedIn: https://www.linkedin.com/in/gözde-dirican-264093388/
+🔗 LinkedIn: https://www.linkedin.com/in/gozde-dirican-264093388/
